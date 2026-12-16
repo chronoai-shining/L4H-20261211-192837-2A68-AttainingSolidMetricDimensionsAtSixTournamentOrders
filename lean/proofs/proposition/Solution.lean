@@ -1,10 +1,5 @@
 import Target
-import SolidOrder6
-import SolidOrder7
-import SolidOrder8
-import SolidOrder9
-import SolidOrder10
-import SolidOrder11
+import SolidTournamentExamples
 
 theorem wishpool_solution : wishpool_target_prop := by
   refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩
