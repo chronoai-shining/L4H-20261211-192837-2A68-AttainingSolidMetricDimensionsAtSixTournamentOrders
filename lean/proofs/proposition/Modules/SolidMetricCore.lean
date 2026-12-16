@@ -1,4 +1,12 @@
-import Mathlib
+import Mathlib.Combinatorics.Quiver.Path
+import Mathlib.Data.ENat.Lattice
+import Mathlib.Data.ENat.Basic
+import Mathlib.Data.Fintype.Card
+import Mathlib.Data.Fintype.BigOperators
+import Mathlib.Data.Fin.VecNotation
+import Mathlib.Order.ConditionallyCompleteLattice.Finset
+import Mathlib.Tactic.Push
+import Mathlib.Tactic.NormNum
 
 open Quiver
 
